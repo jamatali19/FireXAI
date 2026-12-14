@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 245 245 247;
+  --surface: 255 255 255;
+  --raised: 242 242 247;
+  --label: 29 29 31;
+  --muted: 110 110 115;
+  --hairline: 0 0 0;
+  --accent: 255 112 0;
+  --ok: 52 199 89;
+  --warn: 255 159 10;
+  --danger: 255 59 48;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 0 0 0;
+    --surface: 28 28 30;
+    --raised: 44 44 46;
+    --label: 245 245 247;
+    --muted: 152 152 157;
+    --hairline: 255 255 255;
+    --accent: 255 130 20;
+    --ok: 48 209 88;
+    --warn: 255 159 10;
+    --danger: 255 69 58;
+  }
+}
+
+@layer base {
+  html { color-scheme: light dark; }
+  body {
+    @apply bg-app text-label font-sans antialiased;
+    letter-spacing: -0.011em;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface rounded-card p-5 shadow-soft ring-1 ring-hairline/5;
+  }
+  .btn-primary {
+    @apply bg-accent text-white font-semibold rounded-pill transition duration-200 ease-spring
+           hover:brightness-110 active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .badge {
+    @apply inline-flex items-center text-xs font-medium px-2.5 py-1 rounded-pill;
+  }
+  .section-title {
+    @apply text-[17px] font-semibold tracking-tight text-label;
+  }
+  .caption {
+    @apply text-[13px] text-muted leading-snug;
+  }
+}
+
+/* iOS-style slider */
+input[type='range'].range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  outline: none;
+  cursor: pointer;
+}
+input[type='range'].range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3), 0 0 0 0.5px rgb(0 0 0 / 0.1);
+}
+input[type='range'].range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.3), 0 0 0 0.5px rgb(0 0 0 / 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

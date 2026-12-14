@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=FireXAI Detector
+GenericName=Fire & Smoke Detection
+Comment=Explainable AI Fire and Smoke Detection with LIME and SHAP
+Exec=/home/fawad/Desktop/saad Data and code/desktop-app/launch.sh
+Icon=/home/fawad/Desktop/saad Data and code/desktop-app/assets/icon.png
+Terminal=false
+StartupNotify=true
+Categories=Science;Education;
+Keywords=fire;smoke;detection;AI;XAI;YOLO;
+StartupWMClass=FireXAI Detector

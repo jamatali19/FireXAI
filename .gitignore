@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+**/venv/
+env/
+.venv/
+fire-xai-detector/backend/env
+
+# Environment secrets
+.env
+
+# Node.js / Build artifacts
+node_modules/
+dist/
+dist-electron/
+
+# Large model weights, archives & raw datasets (GitHub 100 MB limit)
+*.pt
+*.zip
+*.7z
+code and dataset/D-Fire/
+code and dataset/firexai_v2_experiment/
+code and dataset/_archived_v1_models/
+Model Output Runs/*
+
+# Private thesis drafts & doc generators
+*.docx
+THESIS_UPDATES_READY.md
+code and dataset/build_complete_thesis_docx.py
+code and dataset/build_easy_guide_docx.py
+code and dataset/generate_thesis_figures.py
+
+# OS / Editor / Runtime logs
+.DS_Store
+Thumbs.db
+startup_log.txt
+.vscode/
+Ultralytics/

@@ -1,0 +1,7 @@
+category,image,stage1_color_guard,raw_models_fired,stage2_suppressed_clusters,stage2_surviving_clusters,stage3_veto_applied,final_false_alarm,stopped_at,veto_reason
+synthetic_solid,solid_orange.png,True,4,0,1,False,False,stage1_color_guard,
+synthetic_solid,solid_red.png,True,3,0,1,False,False,stage1_color_guard,
+synthetic_solid,solid_yellow.png,True,3,1,0,False,False,stage1_color_guard,
+synthetic_solid,solid_grey.png,True,2,2,0,False,False,stage1_color_guard,
+synthetic_solid,solid_black.png,True,0,0,0,False,False,stage1_color_guard,
+synthetic_gradient,warm_sunset_gradient.png,False,3,0,1,False,True,SURVIVED_FALSE_ALARM,
